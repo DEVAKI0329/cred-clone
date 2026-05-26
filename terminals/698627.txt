@@ -1,0 +1,54 @@
+---
+pid: 9900
+cwd: "C:\\Users\\sanka\\.cursor\\projects\\C-Users-sanka-AppData-Local-Temp-7b417186-6233-456e-b00d-5d3e626f3ae0\\cred-clone"
+command: "cd \"C:\\Users\\sanka\\.cursor\\projects\\C-Users-sanka-AppData-Local-Temp-7b417186-6233-456e-b00d-5d3e626f3ae0\\cred-clone\"; npm run dev"
+started_at: 2026-05-26T10:07:06.752Z
+running_for_ms: 2803975  
+---
+
+> cred-clone@0.0.0 dev
+> vite
+
+
+  VITE v8.0.14  ready in 628 ms
+
+  ➜  Local:   http://localhost:5173/
+  ➜  Network: use --host to expose
+3:45:07 pm [vite] (client) page reload index.html
+3:45:20 pm [vite] (client) hmr update /src/index.css
+3:45:23 pm [vite] (client) hmr update /src/components/NeoPopButton.jsx
+3:45:37 pm [vite] (client) hmr update /src/components/Navbar.jsx
+3:45:48 pm [vite] (client) hmr update /src/components/Hero.jsx
+3:45:51 pm [vite] (client) hmr update /src/components/About.jsx
+3:45:59 pm [vite] (client) hmr update /src/components/Features.jsx
+3:46:24 pm [vite] (client) hmr update /src/components/Security.jsx
+3:46:28 pm [vite] (client) hmr update /src/components/Testimonials.jsx
+3:46:44 pm [vite] (client) hmr update /src/components/Footer.jsx
+3:46:47 pm [vite] (client) hmr update /src/App.jsx
+3:46:50 pm [vite] (client) hmr update /src/components/PhoneMockup.jsx
+3:47:04 pm [vite] (client) hmr update /src/App.jsx
+3:47:04 pm [vite] (client) hmr update /src/App.jsx
+4:21:12 pm [vite] (client) hmr update /src/index.css
+4:21:12 pm [vite] (client) hmr update /src/components/NeoPopButton.jsx
+4:21:12 pm [vite] (client) hmr update /src/components/Navbar.jsx
+4:21:12 pm [vite] (client) hmr update /src/components/Hero.jsx
+4:21:12 pm [vite] (client) hmr update /src/components/About.jsx
+4:22:20 pm [vite] (client) hmr update /src/components/Deserve.jsx
+4:22:20 pm [vite] (client) hmr update /src/components/Rewards.jsx
+4:22:20 pm [vite] (client) hmr update /src/components/BrandMarquee.jsx
+4:22:20 pm [vite] (client) hmr update /src/components/Security.jsx
+4:22:20 pm [vite] (client) hmr update /src/components/Testimonials.jsx
+4:22:20 pm [vite] (client) hmr update /src/components/ClosingCTA.jsx
+4:22:20 pm [vite] (client) hmr update /src/components/Footer.jsx
+4:22:43 pm [vite] (client) hmr update /src/index.css
+4:22:43 pm [vite] (client) hmr update /src/components/NeoPopButton.jsx
+4:22:43 pm [vite] (client) hmr update /src/components/Navbar.jsx
+4:22:43 pm [vite] (client) hmr update /src/components/Hero.jsx
+4:22:43 pm [vite] (client) hmr update /src/components/About.jsx
+4:22:43 pm [vite] (client) hmr update /src/components/Deserve.jsx
+4:22:43 pm [vite] (client) hmr update /src/components/BrandMarquee.jsx
+4:22:43 pm [vite] (client) hmr update /src/components/Rewards.jsx
+4:22:43 pm [vite] (client) hmr update /src/components/Security.jsx
+4:22:43 pm [vite] (client) hmr update /src/components/Testimonials.jsx
+4:22:43 pm [vite] (client) hmr update /src/components/ClosingCTA.jsx
+4:22:43 pm [vite] (client) hmr update /src/components/Footer.jsx
